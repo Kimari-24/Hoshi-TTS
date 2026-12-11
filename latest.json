@@ -1,0 +1,10 @@
+{
+  "version": "1.1.1",
+  "pub_date": "2026-12-11T03:53:22.398Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdDNiT21zRVIzcTIrcjFGdWxrWUNvaXlrdDdVV2EwK1I3WHE4VnhUZXlpNVZzL3VQbnloRk1oNmVRL2pISG5JMnFSSDk3ck5nRDJITzhZMXc3U2p4U3BRdWgzYUZMY1E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTYxMjAwCWZpbGU6VFRTIEhvc2hpXzEuMS4xX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjEuMQp5Qi9oZ2JXMmVtU292RVMxam5ZeGRiUGc1VXUwYUx4ek9yTHR4UjNkek4wa3U3Qm1FbW4wTk1NejI0TkR4Y3d6ZXJNMU5ZeWwyaE10enZWUnAySHZEUT09Cg==",
+      "url": "https://github.com/Kimari-24/Hoshi-TTS/raw/main/TTS-Hoshi-1.1.1-instalador.exe"
+    }
+  }
+}
