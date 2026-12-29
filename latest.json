@@ -1,10 +1,10 @@
 {
-  "version": "1.2.2",
-  "pub_date": "2026-12-25T19:02:38.464Z",
+  "version": "1.2.3",
+  "pub_date": "2026-12-29T22:36:09.471Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdDNiT21zRVIzcTlIWXNtTkY0THVSRitsUkE2SUVzMXVKMm1nN3pxNTFZMmVYVytjNmNOeEpmUnlBQW9vZi9wVGh0bmoxVXJ3dFVVRlUyZ3phY1VsMTkzdURHUnJpQUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjI1MzU2CWZpbGU6VFRTIEhvc2hpXzEuMi4yX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMgpvbUNJYzR5WnExVzFzQXEyNVkzaSt0cGgydC9yc3JjWHY2YlJPRjc4NzdtQ2ZFUHdPY3FvY1QrT2tCY0ZGTHYwMExhdXA1WGRLVm1pdDVJZzU3bDZEdz09Cg==",
-      "url": "https://github.com/Kimari-24/Hoshi-TTS/raw/main/TTS-Hoshi-1.2.2-instalador.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUdDNiT21zRVIzcTh5QkhLcE1NaHJKYS9kZ0gzYkJQR0NlU2Z4S2dpTCtzdk4ybm8wUXNLcTc1OWVjNlBYaTlEY29lY1pjTlhHMWVzMHFOY0hVaUt6ZkxWZldYVlVET0FJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTgzNzY3CWZpbGU6VFRTIEhvc2hpXzEuMi4zX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjIuMwppUmQzTkN6cVhoMUo3NGZzNHBTRjV3akNBT0xmeXF6N2dqaU5UMmtQMzRNYllBOTJGTkpFbzV1a2JLNXYrQlZHWnlGeXRQSytSMnBRMkY2Q3VXSFlBQT09Cg==",
+      "url": "https://github.com/Kimari-24/Hoshi-TTS/raw/main/TTS-Hoshi-1.2.3-instalador.exe"
     }
   }
 }
